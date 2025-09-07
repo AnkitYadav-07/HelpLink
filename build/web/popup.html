@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popup Alert</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+    }
+
+    /* Popup card */
+    .popup {
+      position: fixed;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      color: #333;
+      padding: 15px 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+      font-size: 16px;
+      font-weight: 500;
+      z-index: 9999;
+      opacity: 0;
+      transition: all 0.5s ease-in-out;
+    }
+
+    .popup.show {
+      top: 50px; /* slides down */
+      opacity: 1;
+    }
+
+    .popup.success {
+      border-left: 6px solid #10b981; /* green */
+    }
+
+    .popup.error {
+      border-left: 6px solid #ef4444; /* red */
+    }
+
+    .popup.warning {
+      border-left: 6px solid #f59e0b; /* yellow */
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="showPopup('User already exists!', 'error')">Show Error</button>
+  <button onclick="showPopup('Registration Successful!', 'success')">Show Success</button>
+  <button onclick="showPopup('Please fill all fields!', 'warning')">Show Warning</button>
+
+  <div id="popup" class="popup"></div>
+
+  <script>
+    function showPopup(message, type) {
+      const popup = document.getElementById("popup");
+      popup.textContent = message;
+      popup.className = "popup " + type; 
+      popup.classList.add("show");
+
+      setTimeout(() => {
+        popup.classList.remove("show");
+      }, 3000); // auto hide after 3s
+    }
+  </script>
+
+</body>
+</html>

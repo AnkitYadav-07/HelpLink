@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/DAO/NgoDAO.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/citizen_dashboard.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/UserLocationAPI.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/model/Citizen_LoginAuthenticator.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/manage_volenteers.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/logout.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/UpdateReportStatus.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/model/Citizen_RegistrationAuthenticator.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/ngo_profile_update.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/CitizenLoginChecker.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/members.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/dto/UserDTO.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/login_citizen.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/CitizenRegistrationChecker.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/login_ngo.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/Images/9176829_6660.jpg</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/index.html</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/NGORegistrationChecker.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/DAO/CitizenDAO.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/model/Reports_Model.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/NGOLoginChecker.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/registration_ngo.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/report_issue.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/about.html</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/dto/NGOdto.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/NGOLocationAPI.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/registration_citizen.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/view_reports.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/popup.html</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/UpdateNGOProfile.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/UpdateCitizenProfile.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/AddVolunteerServlet.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/index.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/ngo_home.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/citizen_profile_update.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/ngo_dashboard.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/model/NGO_RegistrationAuthenticator.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/DeleteMemberServlet.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/citizen_home.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/Distance/DistanceCalculator.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/web/myReports.jsp</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/model/NGO_Location.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/dto/ReportsDTO.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/model/NGO_LoginAuthenticator.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/model/Citizen_Location.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/controller/ReportIssueServlet.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/utils/PasswordHasher.java</file>
+            <file>file:/C:/Users/VICTUS/OneDrive/Desktop/Final_NGO/src/java/model/Update_Model.java</file>
+        </group>
+    </open-files>
+</project-private>
